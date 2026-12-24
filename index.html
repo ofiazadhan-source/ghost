@@ -27,7 +27,7 @@ async function checkLicense(){
     let expireDate = data.expireDate.toDate ? data.expireDate.toDate() : new Date(data.expireDate);
     const today = new Date();
     today.setHours(0,0,0,0);
-    expireDate.setHours(0,0,0,0);
+    expireDate.setHours(3,0,0,0);
     const diffDays = Math.ceil((expireDate - today)/(1000*60*60*24));
 
     if(today > expireDate){
