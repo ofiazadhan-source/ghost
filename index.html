@@ -19,8 +19,8 @@ async function checkLicense(){
     const snap = await getDoc(ref);
     if(!snap.exists()){
       await setDoc(ref, { 
-        expireDate: new Date("2026-09-30"), 
-        currentKey: "GINA2026BAYAD", 
+        expireDate: new Date("2027-01-08"), 
+        currentKey: "GINA20270830BAYAD", 
         usedKeys: [] 
       });
       return location.reload();
