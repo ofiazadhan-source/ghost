@@ -30,7 +30,7 @@ async function checkLicense(){
       <div style="min-height:100vh;background:#FFF8E1;display:flex;align-items:center;justify-content:center;padding:20px;font-family:Segoe UI;box-sizing:border-box;">
         <div style="background:white;padding:30px;border-radius:20px;box-shadow:0 6px 20px rgba(0,0,0,0.2);max-width:380px;width:100%;border-top:6px solid #D32F2F;text-align:center;">
           <h1 style="color:#D32F2F;">🔒 LICENSE EXPIRED</h1>
-          <p>ALING GINA STORE<br>GCash to Activate 558 per month<br>Dev:Dante V 0905-273-3253</p>
+          <p>ALING GINA STORE<br>GCash to Activate 558 per month<br>Name:Dante V<br>0905-273-3253</p>
           <input id="keyInput" placeholder="Enter License Key" style="width:100%;padding:12px;margin:15px 0;border:2px solid #FFCC80;border-radius:10px;text-align:center;box-sizing:border-box;">
           <button id="activateBtn" style="width:100%;padding:12px;background:#D32F2F;color:white;border:none;border-radius:10px;font-weight:bold;">ACTIVATE</button>
           <p id="msg" style="color:red;font-size:12px;"></p>
